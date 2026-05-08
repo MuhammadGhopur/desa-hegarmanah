@@ -1,0 +1,3 @@
+ALTER TABLE users
+  ADD COLUMN foto_profil VARCHAR(500) NULL AFTER no_hp;
+
