@@ -253,22 +253,8 @@ export default function Navbar() {
               >
                 Galeri
               </NavLink>
-              <NavLink
-                to="/dana-desa"
-                className="block px-5 py-2.5 text-sm text-slate-600 hover:text-primary hover:bg-slate-50 transition-colors"
-              >
-                Dana Desa
-              </NavLink>
-              
             </div>
           </div>
-
-          <a
-            href="#lokasi"
-            className="relative py-2 text-sm font-semibold text-slate-700 hover:text-primary transition-all duration-300 px-2.5 xl:px-3"
-          >
-            Kontak
-          </a>
         </nav>
 
         {/* Kanan: Login + mobile toggle */}
@@ -469,20 +455,8 @@ export default function Navbar() {
               <NavLink to="/galeri" onClick={closeMobileMenu} className="text-slate-600 py-1 text-sm">
                 Galeri
               </NavLink>
-              <NavLink to="/dana-desa" onClick={closeMobileMenu} className="text-slate-600 py-1 text-sm">
-                Dana Desa
-              </NavLink>
             </div>
           </div>
-
-          {/* Kontak */}
-          <a
-            href="#lokasi"
-            onClick={closeMobileMenu}
-            className="block text-lg font-bold text-slate-900 py-2 border-b border-slate-100"
-          >
-            Kontak
-          </a>
 
           <div className="pt-6">
             <NavLink
